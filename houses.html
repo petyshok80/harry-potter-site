@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter World - Факультеты Хогвартса</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Merriweather:wght@400;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">⚡</div>
+                <h1>Harry Potter World</h1>
+            </div>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li>
+                        <a href="houses.html" class="active"><i class="fas fa-flag"></i> Факультеты</a>
+                        <ul class="submenu">
+                            <li><a href="#gryffindor">Гриффиндор</a></li>
+                            <li><a href="#slytherin">Слизерин</a></li>
+                            <li><a href="#ravenclaw">Когтевран</a></li>
+                            <li><a href="#hufflepuff">Пуффендуй</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="calculator.html"><i class="fas fa-calculator"></i> Калькулятор</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Факультеты Хогвартса</h1>
+            <p>Хогвартс был основан четырьмя великими волшебниками: Годриком Гриффиндором, Салазаром Слизерином,
+                Кандидой Когтевран и Пенелопой Пуффендуй. Каждый основал свой факультет, ценивший определённые качества
+                в учениках.</p>
+            <p>Распределяющая Шляпа определяет, к какому факультету принадлежит каждый студент.</p>
+        </section>
+
+        <section class="houses-section">
+            <div class="house-card" id="gryffindor">
+                <div class="house-header">
+                    <div class="house-colors" style="background: linear-gradient(135deg, #740001 0%, #d4af37 100%);">
+                    </div>
+                    <div class="house-image">
+                        <img src="images/gryffindor.jpg" alt="Герб Гриффиндора">
+                    </div>
+                    <h2>Гриффиндор</h2>
+                    <div class="house-mascot">
+                        <i class="fas fa-paw"></i> Талисман: Лев
+                    </div>
+                </div>
+
+                <div class="house-content">
+                    <div class="house-info">
+                        <h3>Основатель: <span>Годрик Гриффиндор</span></h3>
+                        <p>Гриффиндор ценит храбрость, отвагу, решительность и благородство. Студенты этого факультета
+                            часто становятся лидерами и защитниками слабых.</p>
+                        <p>Гостиная Гриффиндора находится в Башне Гриффиндора, вход охраняет Полная Дама. Для входа
+                            нужно назвать правильный пароль.</p>
+                    </div>
+
+                    <div class="house-qualities">
+                        <h4>Качества:</h4>
+                        <ul>
+                            <li><i class="fas fa-shield-alt"></i> Храбрость</li>
+                            <li><i class="fas fa-fist-raised"></i> Отвага</li>
+                            <li><i class="fas fa-medal"></i> Благородство</li>
+                            <li><i class="fas fa-bolt"></i> Решительность</li>
+                        </ul>
+                    </div>
+
+                    <div class="house-famous">
+                        <h4>Известные студенты:</h4>
+                        <p>Гарри Поттер, Гермиона Грейнджер, Рон Уизли, Альбус Дамблдор, Минерва Макгонагалл</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="house-card" id="slytherin">
+                <div class="house-header">
+                    <div class="house-colors" style="background: linear-gradient(135deg, #1a472a 0%, #aaaaaa 100%);">
+                    </div>
+                    <div class="house-image">
+                        <img src="images/slytherin.jpg" alt="Герб Слизерина">
+                    </div>
+                    <h2>Слизерин</h2>
+                    <div class="house-mascot">
+                        <i class="fas fa-serpent"></i> Талисман: Змея
+                    </div>
+                </div>
+
+                <div class="house-content">
+                    <div class="house-info">
+                        <h3>Основатель: <span>Салазар Слизерин</span></h3>
+                        <p>Слизерин ценит амбициозность, хитрость, находчивость и стремление к величию. Многие
+                            волшебники этого факультета становятся влиятельными личностями.</p>
+                        <p>Гостиная Слизерина находится в подземельях Хогвартса под Чёрным озером. Вход открывается
+                            паролем.</p>
+                    </div>
+
+                    <div class="house-qualities">
+                        <h4>Качества:</h4>
+                        <ul>
+                            <li><i class="fas fa-crown"></i> Амбициозность</li>
+                            <li><i class="fas fa-brain"></i> Хитрость</li>
+                            <li><i class="fas fa-lightbulb"></i> Находчивость</li>
+                            <li><i class="fas fa-chess-queen"></i> Лидерство</li>
+                        </ul>
+                    </div>
+
+                    <div class="house-famous">
+                        <h4>Известные студенты:</h4>
+                        <p>Северус Снегг, Драко Малфой, Том Реддл (Лорд Волан-де-Морт), Беллатриса Лестрейндж</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="house-card" id="ravenclaw">
+                <div class="house-header">
+                    <div class="house-colors" style="background: linear-gradient(135deg, #0e1a40 0%, #946b2d 100%);">
+                    </div>
+                    <div class="house-image">
+                        <img src="images/ravenclaw.jpg" alt="Герб Когтеврана">
+                    </div>
+                    <h2>Когтевран</h2>
+                    <div class="house-mascot">
+                        <i class="fas fa-feather-alt"></i> Талисман: Орёл
+                    </div>
+                </div>
+
+                <div class="house-content">
+                    <div class="house-info">
+                        <h3>Основатель: <span>Кандида Когтевран</span></h3>
+                        <p>Когтевран ценит ум, мудрость, творчество и любознательность. Студенты этого факультета часто
+                            становятся учёными, изобретателями и мыслителями.</p>
+                        <p>Гостиная Когтеврана находится в башне на западной стороне замка. Для входа нужно ответить на
+                            загадку, которую задаёт бронзовый орёл.</p>
+                    </div>
+
+                    <div class="house-qualities">
+                        <h4>Качества:</h4>
+                        <ul>
+                            <li><i class="fas fa-brain"></i> Мудрость</li>
+                            <li><i class="fas fa-book"></i> Интеллект</li>
+                            <li><i class="fas fa-palette"></i> Творчество</li>
+                            <li><i class="fas fa-search"></i> Любознательность</li>
+                        </ul>
+                    </div>
+
+                    <div class="house-famous">
+                        <h4>Известные студенты:</h4>
+                        <p>Луна Лавгуд, Чжоу Чанг, Филиус Флитвик, Сибилла Трелони, Гилдерой Локхарт</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="house-card" id="hufflepuff">
+                <div class="house-header">
+                    <div class="house-colors" style="background: linear-gradient(135deg, #ecb939 0%, #372e29 100%);">
+                    </div>
+                    <div class="house-image">
+                        <img src="images/hufflepuff.jpg" alt="Герб Пуффендуя">
+                    </div>
+                    <h2>Пуффендуй</h2>
+                    <div class="house-mascot">
+                        <i class="fas fa-paw"></i> Талисман: Барсук
+                    </div>
+                </div>
+
+                <div class="house-content">
+                    <div class="house-info">
+                        <h3>Основатель: <span>Пенелопа Пуффендуй</span></h3>
+                        <p>Пуффендуй ценит трудолюбие, верность, честность и справедливость. Это самый дружелюбный и
+                            сплочённый факультет Хогвартса.</p>
+                        <p>Гостиная Пуффендуя находится рядом с кухнями замка. Вход скрыт за стопкой бочек в углублении
+                            справа от кухонной двери.</p>
+                    </div>
+
+                    <div class="house-qualities">
+                        <h4>Качества:</h4>
+                        <ul>
+                            <li><i class="fas fa-hard-hat"></i> Трудолюбие</li>
+                            <li><i class="fas fa-heart"></i> Верность</li>
+                            <li><i class="fas fa-balance-scale"></i> Справедливость</li>
+                            <li><i class="fas fa-handshake"></i> Честность</li>
+                        </ul>
+                    </div>
+
+                    <div class="house-famous">
+                        <h4>Известные студенты:</h4>
+                        <p>Седрик Диггори, Ньют Саламандер, Помона Стебль, Хаффлпаффский призрак — Толстый Монах</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sorting-info">
+            <h2>Процесс распределения</h2>
+            <div class="sorting-content">
+                <div class="sorting-text">
+                    <p>Каждый год 1 сентября новые студенты Хогвартса проходят церемонию распределения по факультетам с
+                        помощью Распределяющей Шляпы.</p>
+                    <p>Шляпа, принадлежавшая когда-то Годрику Гриффиндору, обладает способностью читать мысли и
+                        определять, какие качества наиболее развиты в студенте.</p>
+                    <p>Распределение учитывает не только врождённые качества, но и выбор самого студента — именно так
+                        Гарри Поттер попал в Гриффиндор, а не в Слизерин.</p>
+                </div>
+                <div class="sorting-hat">
+                    <div class="hat-icon">
+                        <i class="fas fa-hat-cowboy-side"></i>
+                    </div>
+                    <p>"Распределяющая Шляпа видит то, что скрыто в вашем сердце"</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-icon">⚡</div>
+                <h3>Harry Potter World</h3>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Главная</a>
+                <a href="houses.html">Факультеты</a>
+                <a href="calculator.html">Калькулятор</a>
+            </div>
+
+            <div class="footer-info">
+                <p>Harry Potter World. Все права защищены.</p>
+                <p>Сайт создан в образовательных целях. Все материалы принадлежат их правообладателям.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

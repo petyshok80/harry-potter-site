@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter World - Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Merriweather:wght@400;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">⚡</div>
+                <h1>Harry Potter World</h1>
+            </div>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Главная</a></li>
+                    <li>
+                        <a href="houses.html"><i class="fas fa-flag"></i> Факультеты</a>
+                        <ul class="submenu">
+                            <li><a href="houses.html#gryffindor">Гриффиндор</a></li>
+                            <li><a href="houses.html#slytherin">Слизерин</a></li>
+                            <li><a href="houses.html#ravenclaw">Когтевран</a></li>
+                            <li><a href="houses.html#hufflepuff">Пуффендуй</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="calculator.html"><i class="fas fa-calculator"></i> Калькулятор</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Добро пожаловать в мир волшебства!</h2>
+                <p class="hero-subtitle">Откройте для себя тайны Хогвартса, узнайте о факультетах и определите свой
+                    магический потенциал</p>
+                <div class="hero-buttons">
+                    <a href="houses.html" class="btn-primary">Изучить факультеты</a>
+                    <a href="calculator.html" class="btn-secondary">Пройти тест</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="hero-image">
+                    <img src="images/hogwarts.jpg" alt="Хогвартс" style="max-width: 100%; height: auto;">
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2 class="section-title">Мир Гарри Поттера</h2>
+            <p class="section-subtitle">Погрузитесь в удивительную вселенную магии и волшебства</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hat-wizard"></i>
+                    </div>
+                    <h3>Хогвартс</h3>
+                    <p>Школа чародейства и волшебства, где учатся молодые волшебники со всей Британии. Основана более
+                        1000 лет назад.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>Заклинания</h3>
+                    <p>От "Вингардиум Левиоса" до "Экспеллиармус" - изучите самые известные заклинания мира волшебников.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dragon"></i>
+                    </div>
+                    <h3>Магические существа</h3>
+                    <p>Гиппогрифы, фестралы, домовые эльфы и многие другие удивительные создания населяют этот мир.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-quidditch"></i>
+                    </div>
+                    <h3>Квиддич</h3>
+                    <p>Самый популярный вид спорта в волшебном мире. Команды летают на метлах, пытаясь забить мячи в
+                        кольца.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>Определите свой магический путь!</h2>
+                <p>Пройдите наш уникальный тест и узнайте, к какому факультету Хогвартса вы принадлежите, какова ваша
+                    магическая сила и какая профессия в мире волшебства вам подходит.</p>
+                <a href="calculator.html" class="btn-magic">
+                    <i class="fas fa-wand-sparkles"></i> Пройти магический тест
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-icon">⚡</div>
+                <h3>Harry Potter World</h3>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Главная</a>
+                <a href="houses.html">Факультеты</a>
+                <a href="calculator.html">Калькулятор</a>
+            </div>
+
+            <div class="footer-info">
+                <p>Harry Potter World. Все права защищены.</p>
+                <p>Сайт создан в образовательных целях. Все материалы принадлежат их правообладателям.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
